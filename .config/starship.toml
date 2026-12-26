@@ -1,0 +1,9 @@
+right_format = "$time"
+
+[time]
+disabled = false
+time_format = "%m-%d %H:%M"
+format = "[󰥔 $time]($style)"
+
+[mise]
+disabled = false
